@@ -104,7 +104,7 @@ void yyerror(const char *s)
 ```
 # OUTPUT
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a2ac0ca3-1d69-403f-ae13-9748b4d969f6" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/402700e0-8bae-463c-888f-579e510be773" />
 
 
 # RESULT
